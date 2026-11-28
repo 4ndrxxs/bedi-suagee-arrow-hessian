@@ -1,5 +1,7 @@
 # The Bedi–Suagee arrow-matrix Hessian rank
 
+This work is preserved in the [supporting research archive](https://github.com/4ndrxxs/formal-combinatorics/blob/main/archive/README.md#permanent-and-hessian-results).
+
 Does the Hessian rank observed in Remark 2.2.18 at orders 3 through 25 extend to all orders?
 
 ## Theorem
