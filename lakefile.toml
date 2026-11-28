@@ -1,0 +1,19 @@
+name = "ProofBediSuageeArrowHessian"
+version = "0.1.0"
+defaultTargets = ["Result"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "Result"
+roots = ["Result"]
+globs = ["Result"]
+
+[[lean_lib]]
+name = "QuinticPermanent"
+srcDir = "verification/permanent"
+roots = ["HollowGridFactor", "HollowHessianSchur", "PermanentArrowEntries", "PermanentArrowKernel", "PermanentArrowLeaf", "PermanentArrowRank", "PermanentArrowReduction", "PermanentArrowSmall1", "PermanentArrowSmall2", "PermanentArrowSmall3", "PermanentArrowSmall4", "PermanentArrowSmall5", "PermanentArrowTable", "PermanentBorderExpansion", "PermanentBorderJets", "PermanentBorderPolynomial", "PermanentBorderRank", "PermanentCoefficientSigns", "PermanentDegeneration", "PermanentFive", "PermanentHessianSuspension", "PermanentHessianSymmetry", "PermanentOrderTransport", "PermanentRankCertificate", "PermanentSupports", "PermanentWitnesses", "QuinticAffine", "QuinticCorner", "QuinticDerivatives", "QuinticEndpoint", "QuinticHomogeneous", "QuinticKernel", "QuinticPencil", "QuinticRank", "QuinticRegular", "QuinticTorus"]
+globs = ["HollowGridFactor", "HollowHessianSchur", "PermanentArrowEntries", "PermanentArrowKernel", "PermanentArrowLeaf", "PermanentArrowRank", "PermanentArrowReduction", "PermanentArrowSmall1", "PermanentArrowSmall2", "PermanentArrowSmall3", "PermanentArrowSmall4", "PermanentArrowSmall5", "PermanentArrowTable", "PermanentBorderExpansion", "PermanentBorderJets", "PermanentBorderPolynomial", "PermanentBorderRank", "PermanentCoefficientSigns", "PermanentDegeneration", "PermanentFive", "PermanentHessianSuspension", "PermanentHessianSymmetry", "PermanentOrderTransport", "PermanentRankCertificate", "PermanentSupports", "PermanentWitnesses", "QuinticAffine", "QuinticCorner", "QuinticDerivatives", "QuinticEndpoint", "QuinticHomogeneous", "QuinticKernel", "QuinticPencil", "QuinticRank", "QuinticRegular", "QuinticTorus"]
